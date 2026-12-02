@@ -1,6 +1,8 @@
 return {
   {
     "folke/noice.nvim",
+    -- Neovim 本体の ui2 に移行（lua/config/ui2.lua）。戻すときは true にする
+    enabled = false,
     event = "VeryLazy",
     dependencies = {
       "MunifTanjim/nui.nvim",

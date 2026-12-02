@@ -1,4 +1,6 @@
 require("config.options")
+require("config.clipboard")
+require("config.ui2")
 require("config.keymaps")
 require("config.quickfix")
 require("config.compat")
